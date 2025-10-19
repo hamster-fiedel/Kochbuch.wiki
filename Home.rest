@@ -4,4 +4,4 @@ Welcome to the Kochbuch wiki!
 .. toctree::
    :maxdepth: 2
 
-   intro
+   Startseite
